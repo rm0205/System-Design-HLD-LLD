@@ -1,0 +1,391 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" version="28.1.0">
+  <diagram name="Page-1" id="Bm0nSieL-f4SHWYgxuYt">
+    <mxGraphModel dx="1810" dy="2209" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-1" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/identity/Users.svg;" vertex="1" parent="1">
+          <mxGeometry x="90" y="410" width="64" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-2" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.gateway_load_balancer;" vertex="1" parent="1">
+          <mxGeometry x="260" y="393" width="124" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-3" target="Wjpz-E1UReDU8c5cbYSC-106">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-3" value="" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.api_gateway;direction=south;" vertex="1" parent="1">
+          <mxGeometry x="470" y="370" width="150" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-4" value="USER SERVICE&lt;div&gt;- Register User&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="790" y="90" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-5" value="" style="image;html=1;image=img/lib/clip_art/computers/Database_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="1170" y="-10" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-6" value="SEARCH SERVICE&lt;br&gt;-search Product" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="790" y="210" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-7" value="PRODUCT SERVICE&lt;br&gt;- add Product&lt;br&gt;-update Product" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="790" y="340" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-8" value="CART SERVICE&lt;br&gt;- add Product to Cart&lt;br&gt;-update Cart" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="790" y="460" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-9" target="Wjpz-E1UReDU8c5cbYSC-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-9" value="ORDER SERVICE&lt;br&gt;-Order Product" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" vertex="1" parent="1">
+          <mxGeometry x="790" y="710" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-10" value="PAYMENT SERVICE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" vertex="1" parent="1">
+          <mxGeometry x="780" y="960" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-11" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.elasticsearch_service;fillColor=#F58534;gradientColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="190" width="100" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1525" y="322.6" as="targetPoint" />
+            <mxPoint x="1275.0000000000002" y="366.29999999999995" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1525.3" y="366.29999999999995" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-12" value="" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.mongodb;" vertex="1" parent="1">
+          <mxGeometry x="1201.3" y="322.6" width="77.4" height="77.4" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-13" value="" style="image;html=1;image=img/lib/clip_art/computers/Database_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="1198.7" y="470" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-14" value="" style="image;html=1;image=img/lib/clip_art/computers/Database_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="1250" y="678" width="90" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-15" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-4" target="Wjpz-E1UReDU8c5cbYSC-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1130" y="155" as="sourcePoint" />
+            <mxPoint x="1180" y="105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-16" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.011;exitY=0.4;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1140" y="290" as="sourcePoint" />
+            <mxPoint x="1190" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-17" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="180" as="sourcePoint" />
+            <mxPoint x="790" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-18" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="310" as="sourcePoint" />
+            <mxPoint x="790" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-20" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="430" as="sourcePoint" />
+            <mxPoint x="790" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-21" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="560" as="sourcePoint" />
+            <mxPoint x="790" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-22" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-3" target="Wjpz-E1UReDU8c5cbYSC-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="710" as="sourcePoint" />
+            <mxPoint x="790" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-24" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.022;exitY=0.617;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1160" y="410" as="sourcePoint" />
+            <mxPoint x="1210" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-25" value="INVENTORY SERVICE&lt;br&gt;-update quantity of Product" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="790" y="580" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-26" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="660" as="sourcePoint" />
+            <mxPoint x="790" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-27" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="970" y="490" as="sourcePoint" />
+            <mxPoint x="1210" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-29" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="Wjpz-E1UReDU8c5cbYSC-13">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="960" y="610" as="sourcePoint" />
+            <mxPoint x="1010" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-30" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-9" target="Wjpz-E1UReDU8c5cbYSC-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1213.7" y="800" as="sourcePoint" />
+            <mxPoint x="1263.7" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-31" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-10" target="Wjpz-E1UReDU8c5cbYSC-66">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="950" y="911.1800000000001" as="sourcePoint" />
+            <mxPoint x="1270" y="770.0035294117647" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-32" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="500" as="sourcePoint" />
+            <mxPoint x="470" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-35" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.947;exitY=0.747;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="450.05" as="sourcePoint" />
+            <mxPoint x="260" y="459.9401098901099" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-36" value="POST : /register/user" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="550" y="215" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-37" value="GET / search?type={}" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="640" y="310" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-38" value="POST : /add/product" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="610" y="380" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-41" value="POST : /add/product/cart" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="630" y="440" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-42" value="PUT /update/quantity" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="650" y="517" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-43" value="POST : /order" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="670" y="590" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-45" value="Proceed to checkout for Payment" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="670" y="808" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-46" value="Payment Confirm/Failed save to db" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="970" y="930" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-47" target="Wjpz-E1UReDU8c5cbYSC-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-47" value="" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.managed_streaming_for_kafka;" vertex="1" parent="1">
+          <mxGeometry x="1470" y="244.6" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-52" value="&lt;b&gt;CHANGE DATA CAPTURE&amp;nbsp;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="370" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-53" value="ALL product details sent to kafka" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="390" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-54" value="Store Product Details in Elastic Search &lt;br&gt;for better searching" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="175" width="230" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-55" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.576;exitY=-0.041;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="830" y="840" as="sourcePoint" />
+            <mxPoint x="880" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-56" value="search product based on type" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="990" y="198" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-57" value="user details" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="60" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-58" value="add product details in mong db" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="990" y="335.5" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-60" value="Check latest quantity of Product" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="810" y="670" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-61" value="" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="758" width="85.71" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-62" value="Redis Lock&amp;nbsp;&lt;br&gt;OderId : UserId:Quantity ,TTL" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1057.14" y="838" width="180" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-65" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.016;entryY=0.677;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-9" target="Wjpz-E1UReDU8c5cbYSC-61">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1060" y="860" as="sourcePoint" />
+            <mxPoint x="1110" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-66" value="" style="image;html=1;image=img/lib/clip_art/computers/Database_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="1240" y="880" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-68" value="Add order details in redis for locking&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="930" y="800" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-69" value="Remove order details &lt;br&gt;if Payment fail or Confirm" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="740" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-70" target="Wjpz-E1UReDU8c5cbYSC-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-70" value="" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.managed_streaming_for_kafka;" vertex="1" parent="1">
+          <mxGeometry x="1155" y="610" width="45" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-72" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="Wjpz-E1UReDU8c5cbYSC-70">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="960" y="720" as="sourcePoint" />
+            <mxPoint x="1010" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.892;entryY=0.816;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-13" target="Wjpz-E1UReDU8c5cbYSC-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-75" value="CHANGE DATA CAPTURE PIPEPLINE" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="410" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-76" value="iF Payment Failed to update&lt;br&gt;Product quantity back" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="435" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-77" value="If Payment Fail&lt;br&gt;Update Quantity for Product&lt;br&gt;In Inventory" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="590" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-82" value="&lt;b&gt;PostGres Db&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1232.14" y="15" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-83" value="&lt;b&gt;USER&amp;nbsp;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="48" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-84" value="&lt;b&gt;Elastic Search&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="268" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-85" value="&lt;b&gt;&amp;nbsp;Product Mongo DB&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1265" y="322.6" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-86" value="&lt;b&gt;PostGres DB&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1263.7" y="500" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-87" value="&lt;b&gt;CART&lt;br&gt;INVENTORY&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1268.7" y="525" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-88" value="&lt;b&gt;PostGres DB&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="660" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-89" value="&lt;b&gt;ORDER&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="688" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-90" value="&lt;b&gt;PostGres DB&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1315" y="905" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-91" value="&lt;b&gt;PAYMENT&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="935" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-92" value="&lt;b&gt;Kafka&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="658" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-93" value="&lt;b&gt;Kafka&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1560" y="268" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-94" value="&lt;b&gt;API GATEWAY&lt;br&gt;- Routing&lt;br&gt;- Authentication(JWT)&lt;br&gt;- Rate Limiting&lt;br&gt;- Monitoring&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="445" y="525" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-95" value="&lt;b&gt;LOAD BALANCER&lt;br&gt;-Distributed Requests Across Servers&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="210" y="525" width="240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-96" value="&lt;b&gt;USERS&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="90" y="500" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-97" value="SEARCH SERVICE&lt;br&gt;-search Product" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="790" y="268" width="170" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-99" value="PRODUCT SERVICE&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="400" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-100" value="CART SERVICE&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="790" y="520" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-101" value="INVENTORY SERVICE&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="790" y="565" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-102" value="&lt;br&gt;ORDER SERVICE&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" vertex="1" parent="1">
+          <mxGeometry x="790" y="764" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-103" value="PAYMENT SERVICE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1020" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-104" value="Sent Product details to Kafka" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="970" y="640" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-105" value="Add or Update Quantity of Product" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="970" y="510" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-106" value="" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.cdn_content_distribution_network;" vertex="1" parent="1">
+          <mxGeometry x="480" y="130" width="70" height="58.06" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-108" value="CDN" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="495" y="88" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-109" value="Search for hot Queries&lt;br&gt;in CDN" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="360" y="245" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-110" value="" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.managed_streaming_for_kafka;" vertex="1" parent="1">
+          <mxGeometry x="851" y="870" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-111" value="Kafka For Payment" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="725" y="878" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-112" value="" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.managed_apache_cassandra_service;" vertex="1" parent="1">
+          <mxGeometry x="1520" y="625" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-113" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="Wjpz-E1UReDU8c5cbYSC-112">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1315" y="753" as="sourcePoint" />
+            <mxPoint x="1580" y="750" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1560" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-114" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=cronjob" vertex="1" parent="1">
+          <mxGeometry x="1415" y="726" width="66.67" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-116" value="Run Every Day to Transfer&lt;br&gt;Delivered Order from Postgres to Cassandra&lt;br&gt;- Reduce Load on Postgres DB" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1318.34" y="788" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-117" value="&lt;b&gt;Apace Cassandra&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1499" y="585" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-118" value="CDN for Images of Product" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="535" y="145" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-119" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.s3;fillColor=#E05243;gradientColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="262.5" width="56.5" height="47.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-120" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="Wjpz-E1UReDU8c5cbYSC-97" target="Wjpz-E1UReDU8c5cbYSC-119">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="990" y="330" as="sourcePoint" />
+            <mxPoint x="1040" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-121" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.79;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="Wjpz-E1UReDU8c5cbYSC-119">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="960" y="372.6" as="sourcePoint" />
+            <mxPoint x="1010" y="322.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-122" value="&lt;b&gt;S3&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="274" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wjpz-E1UReDU8c5cbYSC-123" value="Product Image&lt;br&gt;&amp;nbsp;Upload" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="957.14" y="290" width="100" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
